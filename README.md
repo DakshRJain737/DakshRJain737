@@ -35,11 +35,6 @@
 <!-- ---------------------------------------STATS------------------------------------------
 --------------------------------------------------------------------------------------------- -->
 
-<p align="center">
-   <a>
-   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=DakshRJain737&theme=dark&hide_border=true"/>
-   </a>
-</p>
 
 <div align="center">
   <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DakshRJain737&theme=github_dark" />
